@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Saffron &amp; Co. Dashboard</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="app">
+    <nav class="sidebar">
+      <h1 class="brand">Saffron &amp; Co.</h1>
+      <ul class="nav-list">
+        <li class="nav-item active">Dashboard</li>
+        <li class="nav-item">Orders</li>
+        <li class="nav-item">Menu</li>
+        <li class="nav-item">Tables</li>
+        <li class="nav-item">Settings</li>
+      </ul>
+    </nav>
+    <main class="main-content">
+      <section class="kpi-section">
+        <div class="kpi-card" id="kpi-sales"><h3>Sales</h3><p class="value" id="salesValue">₦0</p></div>
+        <div class="kpi-card" id="kpi-orders"><h3>Orders</h3><p class="value" id="ordersValue">0</p></div>
+        <div class="kpi-card" id="kpi-avg"><h3>Avg Order</h3><p class="value" id="avgValue">₦0</p></div>
+        <div class="kpi-card" id="kpi-open"><h3>Open Orders</h3><p class="value" id="openValue">0</p></div>
+      </section>
+      <section class="charts-section">
+        <h2>Weekly Sales</h2>
+        <canvas id="salesChart"></canvas>
+      </section>
+      <section class="live-orders-section">
+        <h2>Live Orders</h2>
+        <ul id="ordersList" class="orders-list"></ul>
+      </section>
+      <section class="best-sellers-section">
+        <h2>Best Sellers</h2>
+        <ul id="bestSellers" class="best-sellers-list"></ul>
+      </section>
+      <section class="tables-section">
+        <h2>Table Map</h2>
+        <div id="tableMap" class="table-map"></div>
+      </section>
+    </main>
+  </div>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
